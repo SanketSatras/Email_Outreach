@@ -1,0 +1,5 @@
+{
+  "watch": ["server.js", "controllers", "models", "routes", "services", "middleware", "utils", "config"],
+  "ignore": ["cluster_dump.json", "uploads/*", "*.json"],
+  "ext": "js,mjs"
+}
